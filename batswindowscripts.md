@@ -1,4 +1,4 @@
-[Welcome to the batswindowscripts wiki!
+[Welcome to the batswindowscripts or /windows11-scripts wiki!
 ](https://github.com/uoxyc/batswindowscripts/wiki/Home)
 
 
